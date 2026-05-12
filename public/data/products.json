@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "General Relativity",
+    "description": "The latest volume in the New York Times–bestselling physics series explains Einstein’s masterpiece: the general theory of relativity ",
+    "price": 16983,
+    "image": "/img/Libro 1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "The Black Hole War",
+    "description": "The book covers the black hole information paradox, and the related scientific dispute between Stephen Hawking and Susskind.",
+    "price": 16204,
+    "image": "/img/Libro 2.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "The Cosmic Landscape",
+    "description": "The Cosmic Landscape is a non-fiction popular science book on the anthropic principle and string theory landscape.",
+    "price": 18346,
+    "image": "/img/Libro 3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "The Theoretical Minimum",
+    "description": "Popular science book by Leonard Susskind and George Hrabovsky. The book was first published on January 29, 2013 by Basic Books.",
+    "price": 35000,
+    "image": "/img/Libro 4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Armas de Titanes",
+    "description": "Armas de titanes: Los secretos, trucos y costumbres de aquellos que han alcanzado el éxito ",
+    "price": 42000,
+    "image": "/img/Armas de Titanes.jpg"
+  },
+  {
+    "id": 6,
+    "name": "The Zero Marginal Cost Society",
+    "description": "Jeremy Rifkin argues that the capitalist era is passing—not quickly, but inevitably. The emerging Internet of Things is giving rise to a new economic system that will transform our way of life.",
+    "price": 45500,
+    "image": "/img/The Zero Marginal Cost Society.jpg"
+  }
+]

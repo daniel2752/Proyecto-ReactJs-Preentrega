@@ -1,0 +1,21 @@
+nav .nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+.nav-list li {
+  font-size: 1rem;
+  margin: 0.5rem;
+}
+
+.logo-home {
+  width: 75px;
+  height: auto;
+  margin: 1rem;
+}
+
+.logo-carrito {
+  width: 90px;
+  height: auto;
+  margin: 1rem;
+}
